@@ -1,5 +1,29 @@
 export const projects = [
   {
+    title: "StockCore Inventory Management System",
+    liveUrl: "https://stockcore-p2rf.onrender.com/",
+    category: "Business Software",
+    description: "A solution in development for managing inventory, items, lots, locations, and stock movements, with physical counting and reporting tools.",
+    images: [
+      "/imgProjects/StockCore_1.png",
+      "/imgProjects/StockCore_2.png",
+      "/imgProjects/StockCore_3.png",
+      "/imgProjects/StockCore_4.png",
+      "/imgProjects/StockCore_5.png",
+      "/imgProjects/StockCore_6.png",
+    ],
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zod",
+      "IndexedDB",
+      "next-intl",
+      "Authentication",
+    ],
+    mobile: false,
+  },
+  {
     title: "Turnix Queue & Appointment Platform",
     liveUrl: "https://turnix-saas.onrender.com/",
     category: "Business Software",
