@@ -1,5 +1,11 @@
 export const demoProjects = [
   {
+    title: "StockCore Platform",
+    image: "/imgProjects/stockcore_1.png",
+    tech: "Next.js • TypeScript • Tailwind CSS • Zod • IndexedDB • next-intl • Authentication",
+    Mobile: false,
+  },
+  {
     title: "Turnix Platform",
     image: "/imgProjects/Turnix_4.png",
     tech: "Next.js • TypeScript • Tailwind CSS • Prisma • SQLite • next-intl • Authentication",
