@@ -5,12 +5,12 @@ export const projects = [
     category: "Business Software",
     description: "A solution in development for managing inventory, items, lots, locations, and stock movements, with physical counting and reporting tools.",
     images: [
-      "/imgProjects/StockCore_1.png",
-      "/imgProjects/StockCore_2.png",
-      "/imgProjects/StockCore_3.png",
-      "/imgProjects/StockCore_4.png",
-      "/imgProjects/StockCore_5.png",
-      "/imgProjects/StockCore_6.png",
+      "/imgProjects/stockcore_1.png",
+      "/imgProjects/stockcore_2.png",
+      "/imgProjects/stockcore_3.png",
+      "/imgProjects/stockcore_4.png",
+      "/imgProjects/stockcore_5.png",
+      "/imgProjects/stockcore_6.png",
     ],
     technologies: [
       "Next.js",
